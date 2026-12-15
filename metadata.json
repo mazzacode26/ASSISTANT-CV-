@@ -1,0 +1,6 @@
+{
+  "name": "Arthur Lambeau · Jarvis",
+  "description": "Minimalist executive career portfolio for Arthur Lambeau featuring Jarvis, a trilingual (English, French, Spanish) Gemini 4 Live voice assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
